@@ -21,3 +21,139 @@ Paragraphs 266–290
 - Any questions about the passages?
 - Were there any words, phrases, or concepts you didn't understand?
 :::
+
+---
+
+## “Amidst them all, We stand, life in hand”
+
+::: {.slide-intro}
+In ¶279, Bahá’u’lláh describes the hostility He faced after returning to Baghdad. He then speaks of His willingness to give His life for the Báb, whom He calls the Primal Point.
+:::
+
+::: {.key-quote}
+“Amidst them all, We stand, life in hand, wholly resigned to His will; that perchance, through God’s loving-kindness and His grace, this revealed and manifest Letter may lay down His life as a sacrifice in the path of the Primal Point, the most exalted Word. By Him at Whose bidding the Spirit hath spoken, but for this yearning of Our soul, We would not, for one moment, have tarried any longer in this city. ‘Sufficient Witness is God unto Us.’”
+
+[*Kitáb-i-Íqán*, ¶279](https://www.bahai.org/library/authoritative-texts/bahaullah/kitab-i-iqan/9#105994781){.poem-attrib .proof-attrib}
+:::
+
+::: {.notes}
+Read ¶279 from the linked text. Shoghi Effendi chose the passage as the epigraph to Nabíl’s history of the early Bábí community. In 1934 he quoted it again in [*The Dispensation of Bahá’u’lláh*](https://www.bahai.org/library/authoritative-texts/shoghi-effendi/world-order-bahaullah/9), calling it Bahá’u’lláh’s “most memorable and touching” tribute to the Báb. Ask what the passage expresses in the Íqán and what it brings to the opening of Nabíl’s narrative.
+:::
+
+---
+
+## The manuscript’s journey to Haifa
+
+::: {.incremental}
+- ʻAbdu’l-Bahá transcribed this early copy of the Íqán. Bahá’u’lláh wrote additions in the margins as He reviewed it.
+- The copy stayed in the family of Ḥájí Mírzá Siyyid Muḥammad, the Báb’s uncle. In 1948 his great-granddaughter, Fátimih Khánum-i-Afnán, entrusted it to Ṭaráẓu’lláh Samandarí for Shoghi Effendi.
+- Zikrullah Khadem carried it to Haifa for the International Bahá’í Archives. Shoghi Effendi confirmed its arrival in a cable dated 13 March 1952.
+:::
+
+[Shoghi Effendi’s cable and Samandarí’s recollections, *Ṭaráz-i Iláhí*, vol. 2](https://bahai-library.com/bahailib/73.pdf#page=52){.poem-attrib .proof-attrib}
+
+::: {.notes}
+A [photograph courtesy of the Bahá’í World Centre](https://bahai-library.com/buck_symbol_secret_quran) shows the opening page of this manuscript. Samandarí recalled telling Shoghi Effendi about the handwriting in the margins before the manuscript reached Haifa. Khadem confirmed in 1952 that the manuscript was then in Haifa. See [Bahá’í News no. 261, p. 12](https://file.bahai.media/9/9f/Baha%27i_News_261.pdf#page=12).
+:::
+
+---
+
+## What Shoghi Effendi saw in the margin
+
+::: {.fs-body .account}
+“One evening, as I entered the dining-room, the Guardian was already seated at his place at the table, his face shining with an inner jubilation which he could neither control nor conceal. At his side, upon the table, stood a small bundle, an object wrapped in a coloured silk handkerchief, typical of the East and of Írán in particular. As soon as we were all seated and attentive, even before dinner was served, he said that a pilgrim had that day arrived from Ṭihrán, bringing with him one of the most precious documents to be placed in the archives. He untied the handkerchief and with great reverence lifted out a manuscript in book form, and, placing it in a position that every one could see, added that it contained two original Tablets in the handwriting of ʻAbdu’l-Bahá. One was the Íqán and the other was a Tablet the name of which I do not now remember.”
+
+[Ugo Giachery, *Shoghi Effendi: Recollections*, p. 149](https://bahai-library.com/pdf/g/giachery_shoghi_effendi_recollections_high-res.pdf#page=164){.poem-attrib .proof-attrib}
+:::
+
+---
+
+## What Shoghi Effendi saw in the margin (continued)
+
+::: {.fs-body .account}
+“These manuscripts, Shoghi Effendi stated, were transcribed by ʻAbdu’l-Bahá in His beautiful calligraphy, when He was about eighteen years old, and bore some additions in the Hand of Bahá’u’lláh, insertions which He had written on the margins of many pages in reviewing the manuscripts. Shoghi Effendi had never before seen the original of the Íqán and was deeply astonished to discover that the phrase he had chosen from this book and placed on the title page of his translation of Nabíl’s Narrative, *The Dawn-Breakers*, was an after-reflection of Bahá’u’lláh’s, written by Himself, on the margin of one page. The phrase in question is the one starting: ‘I stand, life in hand, ready; that perchance …’
+
+“The Guardian, that evening, was not only astonished but overjoyed as well, because he was conscious that through a mysterious process he had been inspired to adopt that phrase as an eternal testimonial to Bahá’u’lláh’s yearning to sacrifice His life for the Báb, the Primal Point. All of us who were seated at the table were awed and profoundly stirred, and I, in particular, felt that the existence of a spiritual link between our Guardian and the invisible world of God was something that no one should ever doubt.”
+
+[Ugo Giachery, *Shoghi Effendi: Recollections*, pp. 149–150](https://bahai-library.com/pdf/g/giachery_shoghi_effendi_recollections_high-res.pdf#page=164){.poem-attrib .proof-attrib}
+:::
+
+::: {.notes}
+Giachery reports that this was Shoghi Effendi’s first sight of this manuscript. Fáḍil Mázandarání also described examining it and transcribed the marginal passage in Persian. The handwriting he describes corresponds to the passage from “Amidst them all” through “Sufficient Witness is God unto Us.” See *Asrár al-Áthár*, vol. 1, pp. 267–268, quoted in [*Khurshíd-i Íqán*, §6, item 5](https://oceanoflights.org/khorshid-iqan-dehqani-fa/).
+:::
+
+---
+
+## Sufferings: Ṭihrán and Mázindarán, 1847–1852
+
+::: {.figure-slide .sufferings}
+::: {.fs-body .fs-narrow .incremental}
+- [Late 1848 · Ámul]{.sq-date} [“While confined in the prison of the Land of Mím (Mázindarán) We were one day delivered into the hands of the divines. Thou canst well imagine what befell Us.” [ESW](https://www.bahai.org/library/authoritative-texts/bahaullah/epistle-son-wolf/3#990996010){.sq-src}]{.sq} [He offers Himself in place of His companions and is bastinadoed until His feet bleed.]{.fragment .sq-text}
+- [15 August 1852 · Níyávarán]{.sq-date} [“By the righteousness of God! We were in no wise connected with that evil deed, and Our innocence was indisputably established by the tribunals.” [ESW](https://www.bahai.org/library/authoritative-texts/bahaullah/epistle-son-wolf/2#433308565){.sq-src}]{.sq} [After the attempt on the Sháh’s life He rides out to the Sháh’s camp and is arrested.]{.fragment .sq-text}
+- [August 1852 · March to Ṭihrán]{.sq-date} [“A brutal man, accompanying Us on horseback, snatched off Our hat, whilst We were being hurried along by a troop of executioners and officials.” [ESW](https://www.bahai.org/library/authoritative-texts/bahaullah/epistle-son-wolf/2#433308565){.sq-src}]{.sq} [He is marched in chains, bareheaded and barefoot, and a mob sacks His house.]{.fragment .sq-text}
+- [August–December 1852 · Síyáh-Chál]{.sq-date} [“We were consigned for four months to a place foul beyond comparison.” [ESW](https://www.bahai.org/library/authoritative-texts/bahaullah/epistle-son-wolf/2#433308565){.sq-src}]{.sq} [His feet are in stocks, and the chains on His neck leave the scar He mentions in the Íqán (¶208).]{.fragment .sq-text}
+:::
+
+::: {.fs-map}
+{{< include _exile-map-1.md >}}
+
+[Full timeline on the Sufferings page](../sufferings.html#ṭihrán-and-mázindarán-18471852){.map-caption}
+:::
+:::
+
+---
+
+## Sufferings: Banishment and Baghdád, 1853–1863
+
+::: {.figure-slide .sufferings}
+::: {.fs-body .fs-narrow .incremental}
+- [January 1853 · Banishment]{.sq-date} [“Thy behest summoned this servant to depart out of Persia, accompanied by a number of frail-bodied men and children of tender age, at this time when the cold is so intense that one cannot even speak” [GPB VII](https://www.bahai.org/library/authoritative-texts/shoghi-effendi/god-passes-by/9#266476360){.sq-src}]{.sq} [His young son Mihdí stays behind in Ṭihrán.]{.fragment .sq-text}
+- [1853–1854 · Mírzá Yaḥyá]{.sq-date} [“My Pen, verily, lamenteth over Mine own Self, and My Tablet weepeth sore over what hath befallen Me at the hands of one (Mírzá Yaḥyá) over whom We watched for successive years” [ESW](https://www.bahai.org/library/authoritative-texts/bahaullah/epistle-son-wolf/3#754132499){.sq-src}]{.sq} [His half-brother secretly campaigns by letter to discredit Him.]{.fragment .sq-text}
+- [1854–1856 · Kurdistán]{.sq-date} [“In the early days of Our arrival in this land, when We discerned the signs of impending events, We decided, ere they happened, to retire.” [Íqán ¶278](../read.html#p278){.sq-src}]{.sq} [He spends two years alone in the mountains. His one attendant is killed by robbers.]{.fragment .sq-text}
+- [1856–1863 · Baghdád]{.sq-date} [“None amongst the faithful hath risen to render Us any assistance, nor did anyone feel inclined to help in Our deliverance.” [Íqán ¶279](../read.html#p279){.sq-src}]{.sq} [The Persian consul hires a man to kill Him, and the clergy seek a ruling for holy war.]{.fragment .sq-text}
+:::
+
+::: {.fs-map}
+{{< include _exile-map-2.md >}}
+
+[Full timeline on the Sufferings page](../sufferings.html#banishment-and-baghdád-18531863){.map-caption}
+:::
+:::
+
+---
+
+## Sufferings: Constantinople and Adrianople, 1863–1868
+
+::: {.figure-slide .sufferings}
+::: {.fs-body .fs-narrow .incremental}
+- [August 1863 · Constantinople]{.sq-date} [“Call Thou to remembrance Thine arrival in the City (Constantinople), how the Ministers of the Sulṭán thought Thee to be unacquainted with their laws and regulations, and believed Thee to be one of the ignorant.” [Gleanings](https://www.bahai.org/library/authoritative-texts/bahaullah/gleanings-writings-bahaullah/4#795912043){.sq-src}]{.sq} [The Persian ambassador turns the Ottoman authorities against Him.]{.fragment .sq-text}
+- [December 1863 · To Adrianople]{.sq-date} [“Neither My family, nor those who accompanied Me, had the necessary raiment to protect them from the cold.” [GPB IX](https://www.bahai.org/library/authoritative-texts/shoghi-effendi/god-passes-by/11#633876148){.sq-src}]{.sq} [To get water on the winter journey, the exiles keep fires burning beside the frozen springs.]{.fragment .sq-text}
+- [1864–1866 · Mírzá Yaḥyá]{.sq-date} [“There befell Me at the hands of him whom I have nurtured (Mírzá Yaḥyá), by day and by night, what hath caused the Holy Spirit … to lament.” [ESW](https://www.bahai.org/library/authoritative-texts/bahaullah/epistle-son-wolf/4#536160563){.sq-src}]{.sq} [Yaḥyá poisons Him, and His hand shakes for the rest of His life.]{.fragment .sq-text}
+- [August 1868 · Banishment]{.sq-date} [“The people surrounded the house, and Muslims and Christians wept over Us” [GPB X](https://www.bahai.org/library/authoritative-texts/shoghi-effendi/god-passes-by/12#489808222){.sq-src}]{.sq} [Soldiers surround His house, and His family spends the first night without food.]{.fragment .sq-text}
+:::
+
+::: {.fs-map}
+{{< include _exile-map-3.md >}}
+
+[Full timeline on the Sufferings page](../sufferings.html#constantinople-and-adrianople-18631868){.map-caption}
+:::
+:::
+
+---
+
+## Sufferings: ʻAkká, 1868–1892
+
+::: {.figure-slide .sufferings}
+::: {.fs-body .fs-narrow .incremental}
+- [1868–1870 · The barracks]{.sq-date} [“Know thou that upon Our arrival at this Spot, We chose to designate it as the ‘Most Great Prison.’ Though previously subjected in another land (Ṭihrán) to chains and fetters, We yet refused to call it by that name.” [GPB XI](https://www.bahai.org/library/authoritative-texts/shoghi-effendi/god-passes-by/13#547487647){.sq-src}]{.sq} [The exiles get no food or water the first night. Three of them die of disease.]{.fragment .sq-text}
+- [23 June 1870 · The Purest Branch]{.sq-date} [“Thou seest me in the hands of Mine enemies, and My son bloodstained before Thy face.” [*Messages to America*](https://reference.bahai.org/en/t/se/MA/ma-47.html){.sq-src}]{.sq} [His son Mírzá Mihdí falls through a skylight while praying on the roof and dies.]{.fragment .sq-text}
+- [January 1872 · Arrest]{.sq-date} [“My captivity can bring on Me no shame. Nay, by My life, it conferreth on Me glory.” [GPB XI](https://www.bahai.org/library/authoritative-texts/shoghi-effendi/god-passes-by/13#852681921){.sq-src}]{.sq} [Troops with drawn swords surround His house, and He is held for seventy hours.]{.fragment .sq-text}
+- [1877–1892 · A prisoner to the end]{.sq-date} [“I have not gazed on verdure for nine years.” [Esslemont](https://www.bahai.org/library/other-literature/publications-individual-authors/bahaullah-new-era/5#201057246){.sq-src}]{.sq} [The Sulṭán’s decree is never revoked. He dies a prisoner at Bahjí on 29 May 1892.]{.fragment .sq-text}
+:::
+
+::: {.fs-map}
+{{< include _exile-map-4.md >}}
+
+[Full timeline on the Sufferings page](../sufferings.html#ʻakká-18681892){.map-caption}
+:::
+:::

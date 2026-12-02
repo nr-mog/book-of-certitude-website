@@ -997,3 +997,77 @@ $code-block-font-size: 0.7em;
 
   .attrib { margin-top: 0; font-weight: 400; }
 }
+
+// A long quotation set as plain upright text, a step up from .fs-md, with
+// space between its paragraphs. Not italic: quotations are never set italic.
+.reveal .fs-body.account {
+  font-size: 0.78em;
+
+  p { margin-bottom: 0; }
+  p + p { margin-top: 0.7em; }
+}
+
+// One period of Bahá'u'lláh's sufferings: four dated bullets beside a map of
+// the exile route with that period picked out in gold.
+.reveal .figure-slide.sufferings {
+  align-items: center;
+  margin-top: 0.6em;
+
+  .fs-narrow {
+    font-size: 0.62em;
+    line-height: 1.38;
+    max-width: none;
+
+    li { margin-bottom: 0.7em; }
+  }
+
+  // As on the Sufferings page: date, then His words in bold upright type with
+  // a small source tag, then what happened.
+  .sq-date {
+    display: block;
+    font-family: $font-family-sans-serif;
+    font-size: 0.78em;
+    letter-spacing: 0.03em;
+    color: $ink-faint;
+  }
+
+  .sq {
+    display: block;
+    font-weight: 600;
+    color: $body-color;
+    margin: 0.1em 0 0.15em;
+  }
+
+  .sq-src {
+    font-family: $font-family-sans-serif;
+    font-size: 0.68em;
+    font-weight: 400;
+    letter-spacing: 0.03em;
+    color: $ink-faint;
+    margin-left: 0.3em;
+    text-decoration: none;
+  }
+
+  // The description comes in on its own click, after the quotation.
+  .sq-text { display: block; }
+
+  .fs-map { flex-basis: 470px; }
+  .map-caption { font-size: 0.5em; }
+}
+
+// A slide built around one passage: a short framing line set small, then the
+// passage itself bold and larger, so the words of the Text lead the slide.
+.reveal .slide-intro {
+  font-size: 0.68em;
+  line-height: 1.45;
+  color: $ink-soft;
+}
+
+.reveal .key-quote {
+  margin-top: 0.9em;
+  font-size: 0.86em;
+  font-weight: 600;
+  line-height: 1.45;
+
+  p { margin-bottom: 0; }
+}
